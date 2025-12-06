@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 
-type File = { id: string; name: string; url: string; createdAt: string }; // Added createdAt to type
+type File = { id: string; name: string; url: string; createdat: string }; // Added createdAt to type
 
 function InvoiceExtract() {
   const { toast } = useToast();
@@ -173,7 +173,7 @@ const saveRes = await fetch("https://homeavatardomain.zeabur.app/api/save-file",
                     </span>
                 </div>
                 <p className="text-sm text-gray-500 mt-1">
-                    Generated on: {new Date(file.createdAt).toLocaleDateString()}
+                    Generated on: {new Date(file.createdat).toLocaleDateString()}
                 </p>
               </a>
             ))}
