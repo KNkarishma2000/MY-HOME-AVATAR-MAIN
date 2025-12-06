@@ -17,7 +17,7 @@ function InvoiceExtract() {
     async function fetchFiles() {
       try {
         // Fetch files from the custom API route
-      const res = await fetch("http://localhost:5000/api/get-files");
+      const res = await fetch("https://homeavatardomain.zeabur.app/api/get-files");
 
         if (!res.ok) throw new Error("Failed to load files from server.");
         
@@ -78,7 +78,7 @@ if (!cleanName || !url) {
    throw new Error("Parsed name or url invalid");
 }
 
-const saveRes = await fetch("http://localhost:5000/api/save-file", {
+const saveRes = await fetch("https://homeavatardomain.zeabur.app/api/save-file", {
   method: "POST",
   headers: { "Content-Type": "application/json" },
   body: JSON.stringify({ name: cleanName, url }),
